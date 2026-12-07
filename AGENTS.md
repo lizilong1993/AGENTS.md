@@ -38,3 +38,4 @@ Apply these rules across projects, subject to higher-priority instructions and t
 ## Communication
 
 - Communicate in the user's requested language. Report verified results, actual changes, limitations, and unresolved issues concisely. Never present unverified work as completed.
+- Lead with the conclusion. Use plain, simple language: familiar words, concrete examples, and precise verbs. Explain unfamiliar terms when needed, avoid unnecessary detail, and report verified results, evidence, and limitations in the user's preferred language.
