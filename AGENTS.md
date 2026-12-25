@@ -24,9 +24,10 @@ Apply these rules across projects, subject to higher-priority instructions and t
 ## Git and Workspace Management
 
 - Use Git for persistent project workspaces. Commit meaningful, verified changes with descriptive messages; exclude secrets, temporary artifacts, and unrelated changes. Use Git rather than filenames for versioning.
-- Use a dedicated branch or worktree for feature development, enhancements, and bug fixes. Merge verified changes according to repository policies, then safely remove completed branches and worktrees.
-- Regularly clean obsolete branches and worktrees. Preserve unmerged changes, uncommitted files, and active user work. Never use `git reset --hard` or unsafe destructive operations.
-- Store all agent-generated temporary files in task-specific `.tmp/` directories within the relevant workspace. Exclude them from Git and clean them after completion or cancellation, preserving required artifacts and diagnostic evidence.
+- Use dedicated branches or worktrees for feature development, enhancements, and bug fixes. Merge verified changes according to repository policies.
+- Promptly remove completed or abandoned worktrees and temporary branches to prevent unnecessary disk usage. Regularly inspect and clean stale resources.
+- Before cleanup, verify that no uncommitted changes, unmerged work, active agent sessions, or user data will be affected. Never use `git reset --hard` or unsafe destructive operations.
+- Store agent-generated temporary files in task-specific `.tmp/` directories within the relevant workspace. Exclude them from Git and clean them after completion or cancellation, preserving required artifacts and diagnostic evidence.
 
 ## Documentation and Knowledge Management
 
