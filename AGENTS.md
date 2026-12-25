@@ -28,6 +28,7 @@ Apply these rules across projects, subject to higher-priority instructions and t
 - Promptly remove completed or abandoned worktrees and temporary branches to prevent unnecessary disk usage. Regularly inspect and clean stale resources.
 - Before cleanup, verify that no uncommitted changes, unmerged work, active agent sessions, or user data will be affected. Never use `git reset --hard` or unsafe destructive operations.
 - Store agent-generated temporary files in task-specific `.tmp/` directories within the relevant workspace. Exclude them from Git and clean them after completion or cancellation, preserving required artifacts and diagnostic evidence.
+- Never delete a worktree or branch solely because it is old or inactive. Verify its uncommitted changes, unique commits, and recoverability before removal. Archive valuable work before deletion.
 
 ## Documentation and Knowledge Management
 
